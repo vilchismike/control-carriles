@@ -344,5 +344,12 @@
     "concepto": "Pago para mercantil de constructor",
     "monto": 23069.26,
     "cat": "Materiales"
+  },
+  {
+    "id": 45,
+    "fecha": "2026-11-27",
+    "concepto": "Pago Mercantil de construcción que toques solicito",
+    "monto": 9376.5,
+    "cat": "Materiales"
   }
 ]
