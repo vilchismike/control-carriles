@@ -351,5 +351,12 @@
     "concepto": "Pago Mercantil de construcción que toques solicito",
     "monto": 9376.5,
     "cat": "Materiales"
+  },
+  {
+    "id": 46,
+    "fecha": "2026-11-28",
+    "concepto": "Le doy a Toques en Casa Carriles",
+    "monto": 22000,
+    "cat": "Mano de obra"
   }
 ]
