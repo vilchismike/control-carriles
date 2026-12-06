@@ -372,5 +372,12 @@
     "concepto": "Viene tokes por moneda a mi casa",
     "monto": 2300,
     "cat": "Materiales"
+  },
+  {
+    "id": 49,
+    "fecha": "2026-12-04",
+    "concepto": "Tokes viene a mi casa por dinero para pagarle al pastero PLAFON",
+    "monto": 5500,
+    "cat": "Materiales"
   }
 ]
