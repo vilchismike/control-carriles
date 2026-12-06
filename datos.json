@@ -308,90 +308,103 @@
     "fecha": "2026-11-16",
     "concepto": "Vino tokes por moneda a mi casa",
     "monto": 3000,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 40,
     "fecha": "2026-11-18",
     "concepto": "Vino tokes a villa norte por dinero",
     "monto": 6200,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 41,
     "fecha": "2026-11-20",
     "concepto": "Tokes me pide que deposite a este número para material",
     "monto": 1100,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 42,
     "fecha": "2026-11-21",
     "concepto": "Le doy a tokes personalmente en la obra para nomina",
     "monto": 28000,
-    "cat": "Mano de obra"
+    "cat": "Mano de obra",
+    "editing": false
   },
   {
     "id": 43,
     "fecha": "2026-11-23",
     "concepto": "Vino tokes en moto por moneda",
     "monto": 4000,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 44,
     "fecha": "2026-11-23",
     "concepto": "Pago para mercantil de constructor",
     "monto": 23069.26,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 45,
     "fecha": "2026-11-27",
     "concepto": "Pago Mercantil de construcción que toques solicito",
     "monto": 9376.5,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 46,
     "fecha": "2026-11-28",
     "concepto": "Le doy a Toques en Casa Carriles",
     "monto": 22000,
-    "cat": "Mano de obra"
+    "cat": "Mano de obra",
+    "editing": false
   },
   {
     "id": 47,
     "fecha": "2026-11-28",
     "concepto": "Le doy a Toques para Nomina Pastero carriles",
     "monto": 1200,
-    "cat": "Mano de obra"
+    "cat": "Mano de obra",
+    "editing": false
   },
   {
     "id": 48,
     "fecha": "2026-12-03",
     "concepto": "Viene tokes por moneda a mi casa",
     "monto": 2300,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 49,
     "fecha": "2026-12-04",
     "concepto": "Tokes viene a mi casa por dinero para pagarle al pastero PLAFON",
     "monto": 5500,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 50,
     "fecha": "2026-12-04",
     "concepto": "Pago Mercantil de Construccion Toques casa Carriles",
     "monto": 4688,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 51,
     "fecha": "2026-12-05",
-    "concepto": "$16,900.00",
+    "concepto": "Vino tokes por su nomina a villa norte",
     "monto": 16900,
-    "cat": "Mano de obra"
+    "cat": "Mano de obra",
+    "editing": false
   }
 ]
