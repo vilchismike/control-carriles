@@ -386,5 +386,12 @@
     "concepto": "Pago Mercantil de Construccion Toques casa Carriles",
     "monto": 4688,
     "cat": "Materiales"
+  },
+  {
+    "id": 51,
+    "fecha": "2026-12-05",
+    "concepto": "$16,900.00",
+    "monto": 16900,
+    "cat": "Mano de obra"
   }
 ]
