@@ -427,5 +427,12 @@
     "concepto": "Material de internet, lamparas, accesorios de baño, dicroicos TEMU",
     "monto": 548,
     "cat": "Materiales"
+  },
+  {
+    "id": 55,
+    "fecha": "2026-12-08",
+    "concepto": "Pago Gersa por 2 Tazas de baño para casa Carriles",
+    "monto": 3998,
+    "cat": "Materiales"
   }
 ]
