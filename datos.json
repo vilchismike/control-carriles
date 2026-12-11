@@ -413,5 +413,12 @@
     "concepto": "Viene por dinero para comprar material electrico",
     "monto": 1800,
     "cat": "Materiales"
+  },
+  {
+    "id": 53,
+    "fecha": "2026-12-07",
+    "concepto": "Material de internet, lamparas, accesorios de baño, dicroicos AMAZON",
+    "monto": 5834,
+    "cat": "Materiales"
   }
 ]
