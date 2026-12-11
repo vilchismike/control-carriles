@@ -434,5 +434,12 @@
     "concepto": "Pago Gersa por 2 Tazas de baño para casa Carriles",
     "monto": 3998,
     "cat": "Materiales"
+  },
+  {
+    "id": 56,
+    "fecha": "2026-12-10",
+    "concepto": "Viene tokes a mi casa por moneda",
+    "monto": 5200,
+    "cat": "Materiales"
   }
 ]
