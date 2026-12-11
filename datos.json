@@ -420,5 +420,12 @@
     "concepto": "Material de internet, lamparas, accesorios de baño, dicroicos AMAZON",
     "monto": 5834,
     "cat": "Materiales"
+  },
+  {
+    "id": 54,
+    "fecha": "2026-12-07",
+    "concepto": "Material de internet, lamparas, accesorios de baño, dicroicos TEMU",
+    "monto": 548,
+    "cat": "Materiales"
   }
 ]
