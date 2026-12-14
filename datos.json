@@ -441,5 +441,12 @@
     "concepto": "Viene tokes a mi casa por moneda",
     "monto": 5200,
     "cat": "Materiales"
+  },
+  {
+    "id": 57,
+    "fecha": "2026-12-12",
+    "concepto": "Nomina para la casa de carriles",
+    "monto": 13100,
+    "cat": "Mano de obra"
   }
 ]
