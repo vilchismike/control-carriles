@@ -455,5 +455,12 @@
     "concepto": "Pago Gigante Azulejos lavabos casa carriles",
     "monto": 1780,
     "cat": "Materiales"
+  },
+  {
+    "id": 59,
+    "fecha": "2026-12-12",
+    "concepto": "pago de piso para casa carriles",
+    "monto": 28736.95,
+    "cat": "Materiales"
   }
 ]
