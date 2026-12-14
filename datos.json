@@ -448,5 +448,12 @@
     "concepto": "Nomina para la casa de carriles",
     "monto": 13100,
     "cat": "Mano de obra"
+  },
+  {
+    "id": 58,
+    "fecha": "2026-12-12",
+    "concepto": "Pago Gigante Azulejos lavabos casa carriles",
+    "monto": 1780,
+    "cat": "Materiales"
   }
 ]
