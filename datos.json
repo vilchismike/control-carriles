@@ -469,5 +469,12 @@
     "concepto": "Material mercantil para tokes",
     "monto": 3008.83,
     "cat": "Materiales"
+  },
+  {
+    "id": 61,
+    "fecha": "2026-12-17",
+    "concepto": "Pago de material mercantil",
+    "monto": 1187.97,
+    "cat": "Materiales"
   }
 ]
