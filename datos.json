@@ -476,5 +476,12 @@
     "concepto": "Pago de material mercantil",
     "monto": 1187.97,
     "cat": "Materiales"
+  },
+  {
+    "id": 62,
+    "fecha": "2026-12-19",
+    "concepto": "Nomina para carriles",
+    "monto": 12000,
+    "cat": "Mano de obra"
   }
 ]
