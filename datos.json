@@ -490,5 +490,12 @@
     "concepto": "Tokes pide pagar este material en mercantil del constructor",
     "monto": 3240.73,
     "cat": "Mano de obra"
+  },
+  {
+    "id": 64,
+    "fecha": "2026-12-21",
+    "concepto": "tokes vino a mi casa por material",
+    "monto": 1000,
+    "cat": "Materiales"
   }
 ]
