@@ -483,5 +483,12 @@
     "concepto": "Nomina para carriles",
     "monto": 12000,
     "cat": "Mano de obra"
+  },
+  {
+    "id": 63,
+    "fecha": "2026-12-19",
+    "concepto": "Tokes pide pagar este material en mercantil del constructor",
+    "monto": 3240.73,
+    "cat": "Mano de obra"
   }
 ]
