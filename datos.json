@@ -497,5 +497,12 @@
     "concepto": "tokes vino a mi casa por material",
     "monto": 1000,
     "cat": "Materiales"
+  },
+  {
+    "id": 65,
+    "fecha": "2026-12-23",
+    "concepto": "anticipo puertas de maera, gasolina",
+    "monto": 2500,
+    "cat": "Materiales"
   }
 ]
