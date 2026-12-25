@@ -412,97 +412,111 @@
     "fecha": "2026-12-07",
     "concepto": "Viene por dinero para comprar material electrico",
     "monto": 1800,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 53,
     "fecha": "2026-12-07",
     "concepto": "Material de internet, lamparas, accesorios de baño, dicroicos AMAZON",
     "monto": 5834,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 54,
     "fecha": "2026-12-07",
     "concepto": "Material de internet, lamparas, accesorios de baño, dicroicos TEMU",
     "monto": 548,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 55,
     "fecha": "2026-12-08",
     "concepto": "Pago Gersa por 2 Tazas de baño para casa Carriles",
     "monto": 3998,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 56,
     "fecha": "2026-12-10",
     "concepto": "Viene tokes a mi casa por moneda",
     "monto": 5200,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 57,
     "fecha": "2026-12-12",
     "concepto": "Nomina para la casa de carriles",
     "monto": 13100,
-    "cat": "Mano de obra"
+    "cat": "Mano de obra",
+    "editing": false
   },
   {
     "id": 58,
     "fecha": "2026-12-12",
     "concepto": "Pago Gigante Azulejos lavabos casa carriles",
     "monto": 1780,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 59,
     "fecha": "2026-12-12",
     "concepto": "pago de piso para casa carriles",
     "monto": 28736.95,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 60,
     "fecha": "2026-12-15",
     "concepto": "Material mercantil para tokes",
     "monto": 3008.83,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 61,
     "fecha": "2026-12-17",
     "concepto": "Pago de material mercantil",
     "monto": 1187.97,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 62,
     "fecha": "2026-12-19",
     "concepto": "Nomina para carriles",
     "monto": 12000,
-    "cat": "Mano de obra"
+    "cat": "Mano de obra",
+    "editing": false
   },
   {
     "id": 63,
     "fecha": "2026-12-19",
     "concepto": "Tokes pide pagar este material en mercantil del constructor",
     "monto": 3240.73,
-    "cat": "Mano de obra"
+    "cat": "Mano de obra",
+    "editing": false
   },
   {
     "id": 64,
     "fecha": "2026-12-21",
     "concepto": "tokes vino a mi casa por material",
     "monto": 1000,
-    "cat": "Materiales"
+    "cat": "Materiales",
+    "editing": false
   },
   {
     "id": 65,
-    "fecha": "2026-12-23",
-    "concepto": "anticipo puertas de maera, gasolina",
-    "monto": 2500,
-    "cat": "Materiales"
+    "fecha": "2026-12-22",
+    "concepto": "tokes pide dinero para pagar pintura",
+    "monto": 9800,
+    "cat": "Materiales",
+    "editing": false
   }
 ]
