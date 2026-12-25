@@ -518,5 +518,12 @@
     "monto": 9800,
     "cat": "Materiales",
     "editing": false
+  },
+  {
+    "id": 66,
+    "fecha": "2026-12-23",
+    "concepto": "anticipo puertas de maera, gasolina",
+    "monto": 2500,
+    "cat": "Materiales"
   }
 ]
