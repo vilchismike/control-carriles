@@ -525,5 +525,12 @@
     "concepto": "anticipo puertas de maera, gasolina",
     "monto": 2500,
     "cat": "Materiales"
+  },
+  {
+    "id": 67,
+    "fecha": "2026-12-23",
+    "concepto": "Pago construrama 4 bultos de cemento toques Carriles",
+    "monto": 500,
+    "cat": "Materiales"
   }
 ]
