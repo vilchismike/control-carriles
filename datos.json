@@ -532,5 +532,12 @@
     "concepto": "Pago construrama 4 bultos de cemento toques Carriles",
     "monto": 500,
     "cat": "Materiales"
+  },
+  {
+    "id": 68,
+    "fecha": "2026-12-26",
+    "concepto": "Se le hace transferencia a Tokes",
+    "monto": 14000,
+    "cat": "Mano de obra"
   }
 ]
